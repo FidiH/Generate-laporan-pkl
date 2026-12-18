@@ -78,7 +78,7 @@ Baca Dan pahami catatan harian, jika paham cukup balas iya "iya"
 @Google Docs buat salinan dari template Yang diberikan, ubah data sesuai blok kode, gambar Dan tatahalaman jangan diubah, default template, lampiran jangan di isi.
 ```
 
-## penutup
+## penutupan
 cara di atas masih perlu ditinjau dan diedit ulang untuk disesuaikan agar lebih sesuai yang diharapkan.
 
-jika kalian terbantu dengan cara ini kalian bisa memberikan saya kopi di sini
+jika kalian terbantu dengan cara ini kalian bisa memberikan saya kopi lewat qris, [kasih kopi](https://github.com/user-attachments/assets/fbe3cf65-8aea-4756-9421-51a3fa236f02)
