@@ -8,9 +8,9 @@
 
 ## Unduh bahan dan masukan ke google doc/dokumen
 1. pasang google doc lewat play store setelah itu unduh bahan template [folder](./bahan).
-
-2. setelah di unduh bukan di pengelola file kalian, klik templatenya buka dengan google doc/documen, liat video panduan dibawah
-
+<video src="https://github.com/user-attachments/assets/a3b31ebb-91ea-45d1-bc6f-33ceceeb01ad" controls muted></video>   
+2. setelah di unduh buka di pengelola file kalian, klik templatenya buka dengan google doc/documen, liat video panduan dibawah
+<video src="https://github.com/user-attachments/assets/f834be27-37e4-4c99-876c-65d92fa513de" controls muted></video>   
 3. Buat file txt atau md yang berisi catatan harian kalian selama pkl seperti ini
 
 | tanggal | Bidang Kerja | Jenis Kegiatan |
@@ -67,7 +67,9 @@ Berikut data Yang perlu kamu catat Dulu. Jika paham cukup balas "iya"
 26. Tambahan Penerima Persembahan / Ucapan Terima Kasih (opsional): kedua orang Tua, pembimbing pkl, para guru Dan teman teman pkl
 ```
 
-4. unggah file catatan harian pkl kalian yang telah kalian buat sebelumnya dengan format .txt ataupun .md, klik icon + dan pilih file untuk mengunggah file dan cari file kalian. sertakan promt ini sebelum mengirimkan
+4. unggah file catatan harian pkl kalian yang telah kalian buat sebelumnya dengan format .txt ataupun .md, klik icon + dan pilih file untuk mengunggah file dan cari file kalian. 
+<video src="https://github.com/user-attachments/assets/10948ca0-2a0b-40fb-b7e3-e12ddef6b162" controls muted></video>
+sertakan promt ini sebelum mengirimkan 
 ```text
 Baca Dan pahami catatan harian, jika paham cukup balas iya "iya"
 ```
